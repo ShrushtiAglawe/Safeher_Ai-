@@ -1,0 +1,36 @@
+{
+  "Isolation Forest": {
+    "accuracy": 0.7974,
+    "precision": 0.8281,
+    "recall": 0.4164,
+    "f1": 0.5541,
+    "fpr": 0.0375,
+    "confusion_matrix": [
+      [
+        1979,
+        77
+      ],
+      [
+        520,
+        371
+      ]
+    ]
+  },
+  "One-Class SVM": {
+    "accuracy": 0.8453,
+    "precision": 0.7736,
+    "recall": 0.6902,
+    "f1": 0.7295,
+    "fpr": 0.0875,
+    "confusion_matrix": [
+      [
+        1876,
+        180
+      ],
+      [
+        276,
+        615
+      ]
+    ]
+  }
+}
